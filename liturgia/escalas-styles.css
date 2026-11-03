@@ -219,6 +219,19 @@
     border-color: #2e7d32;
 }
 
+.divisor-tempo.roxa span {
+    color: #5c2e7d;
+    background: #fff;
+    padding: 5px 15px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+}
+
+.divisor-tempo.roxa::before,
+.divisor-tempo.roxa::after {
+    border-color: #5c2e7d
+}
+
 .divisor-tempo.branco span {
     color: #555; /* Cinza escuro para leitura no branco */
     background: #fff;
